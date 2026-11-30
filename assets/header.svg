@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">ssrezaan — useful code, thoughtful interfaces</title>
+  <desc id="desc">A charcoal and warm orange banner with the ssrezaan name and geometric code brackets.</desc>
+  <rect width="1280" height="390" rx="20" fill="#141C1F"/>
+  <g stroke="#283338" stroke-width="1">
+    <path d="M880 0v390M960 0v390M1040 0v390M1120 0v390M1200 0v390"/>
+    <path d="M840 70h440M840 150h440M840 230h440M840 310h440"/>
+  </g>
+  <path d="M52 48h1176" stroke="#344044"/>
+  <rect x="54" y="28" width="10" height="10" rx="2" fill="#F4905D"/>
+  <rect x="69" y="28" width="10" height="10" rx="2" fill="#819E8E"/>
+  <rect x="84" y="28" width="10" height="10" rx="2" fill="#536469"/>
+  <text x="113" y="37" fill="#A8B4B5" font-family="ui-monospace,Consolas,monospace" font-size="13">ssrezaan / projects &amp; experiments</text>
+  <text x="54" y="157" fill="#F0EEE7" font-family="Arial,Helvetica,sans-serif" font-size="91" font-weight="700" letter-spacing="-5">ssrezaan<tspan fill="#F4905D">.</tspan></text>
+  <text x="58" y="216" fill="#F0EEE7" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="500" letter-spacing="-.7">Useful code. Thoughtful interfaces.</text>
+  <text x="59" y="253" fill="#A8B4B5" font-family="Arial,Helvetica,sans-serif" font-size="18">Tools that solve problems. Details that make them better.</text>
+  <g transform="translate(950 116)">
+    <rect width="226" height="148" rx="12" fill="#1C272B" stroke="#4D5A5C"/>
+    <path d="M49 45 21 74l28 29M177 45l28 29-28 29" stroke="#F4905D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m126 36-27 76" stroke="#A8BEB0" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="226" cy="148" r="16" fill="#F4905D"/>
+    <path d="m220 148 4 4 8-9" stroke="#141C1F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M54 309h1172" stroke="#344044"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="14">
+    <text x="58" y="348" fill="#F4905D">Python</text>
+    <text x="139" y="348" fill="#536469">/</text>
+    <text x="165" y="348" fill="#CCD4CF">JavaScript</text>
+    <text x="293" y="348" fill="#536469">/</text>
+    <text x="319" y="348" fill="#CCD4CF">Web interfaces</text>
+    <text x="995" y="348" fill="#A8B4B5">make it useful ↗</text>
+  </g>
+</svg>
